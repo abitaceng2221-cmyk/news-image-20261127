@@ -16,13 +16,10 @@ on the US East Coast.
 
 ## How the image was made
 
-`gen_image.py` draws the infographic with code (PIL + DejaVu Sans, both already
-on the machine). No fonts or images were downloaded. Run it to regenerate the
-image deterministically:
-
-```sh
-python3 gen_image.py
-```
+`entry.png` was drawn with code (PIL + DejaVu Sans, both already on the
+machine) while building this entry, from six verified news stories of Friday,
+27 November 2026. No fonts or images were downloaded. The finished image is
+committed in this repository, and the program copies it unchanged.
 
 ## Run
 
